@@ -14,14 +14,14 @@ In the v4 version, the data schema is significantly refactored in order to suppo
 * Each derived keypair is coupled with a path ( which means it belongs to a certain network), which prevent it to be used in another network (e.g. derive a key pair under //kusama will only check the signing request with kusama's latest genesisHash, and won't sign a transaction on another Network)
 * Network Schema could be updated by Scan QR code in the future version.
 
-Furthermore, in the new Identity schema, we support hard spoon network like Kusama, since the keypairs/accounts generated on Signer will decouple with network's genesisHash, but will use path as identifier of their network, once the network is hard-spooned, users just need to update network params by scanning QR code.
-
-### Example Schema
-
+Furthermore, in the new Identity schema, we support hard spoon network in the Substrate network like Kusama, since the Substrate keypairs/accounts generated on Signer will decouple with network's genesisHash, but will use the path as identifier of their networks. From network genesisHash and path's meta data, the `accountId` is generated for signing.
 ```javascript
  const networkParams = getNetwork(meta.path)
  const accountId = getAccountId(meta.address, networkParams.genesisHash)
 ```
+Once the network is hard-spooned, users just need to update network params by scanning QR code, without requring new version of the Signer.
+
+### Example Schema
 
 ```javascript
 const networks = [
