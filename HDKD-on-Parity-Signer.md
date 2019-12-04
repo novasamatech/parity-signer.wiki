@@ -1,5 +1,3 @@
-# HDKD on Parity-Signer
-
 ## HDKD data schema on Parity Signer v4
 
 In the v4 version, the data schema is significantly refactored in order to support HDKD feature.
