@@ -48,6 +48,7 @@ const identities = [
   {
     encryptedSeed: '{"cipher":"aes-128-ctr","cipherparams":{"iv":e872394210984322432423,"cipherText":"a352dfg3g4245..."}}',
     derivationPassword: '',
+    name: 'identity1',
     //NOTICE: meta is a Map Object
     meta: {
       '//kusma//funding/1': {
@@ -79,6 +80,7 @@ const identities = [
   {
     encryptedSeed: '{"cipher":"aes-128-ctr","cipherparams":{"iv":f872394210984322432423,"cipherText":"sad12343fdcdxa..."}}',
     derivationPassword: '',
+    name: 'identityNew'
     //NOTICE: meta is a Map Object
     meta: {
       '//kusma//funding/1': {
