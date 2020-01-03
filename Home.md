@@ -1,3 +1,3 @@
-Welcome to the parity-signer wiki!
+Welcome to the Parity Signer wiki!
 
-More Usage Instructions could be find on [Parity Wiki](https://wiki.parity.io/Parity-Signer-Mobile-App)
+More usage instructions could be find on [Parity Wiki](https://wiki.parity.io/Parity-Signer-Mobile-App).
