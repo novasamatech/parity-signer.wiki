@@ -1,4 +1,4 @@
-In this page we will list the steps to publish the app on iOS / Android
+In this page we will list the steps to publish the app on iOS App Store / Android Play Store.
 
 ## iOS App Store
 
