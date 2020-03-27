@@ -3,9 +3,9 @@
 
 - `node.js` ( `>=10`)
 - `yarn` (tested on `1.6.0`)
-- `rustup` (tested on `rustup 1.16.0`)
-- `rustc` (tested on `rustc 1.32.0 (9fda7c223 2019-01-16)`)
-- `cargo` (tested on `cargo 1.32.0 (8610973aa 2019-01-02)`)
+- `rustup` (tested on `rustup 1.21.0`)
+- `rustc` (tested on `rustc 1.41.1`,  from 1.42.0 rust dropped 32-bit apple target support)
+- `cargo` (tested on `cargo 1.41.0`)
 - `cocoapods` (`$ sudo gem install cocoapods`)
 - `android_ndk` (tested on `r19`)
 - `Android Studio` (only for Android, tested on `Version 3.3`)
