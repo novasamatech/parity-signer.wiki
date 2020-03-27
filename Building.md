@@ -4,7 +4,7 @@
 - `node.js` ( `>=10`)
 - `yarn` (tested on `1.6.0`)
 - `rustup` (tested on `rustup 1.21.0`)
-- `rustc` (tested on `rustc 1.41.1`,  from 1.42.0 rust dropped 32-bit apple target support)
+- `rustc` (tested on `rustc 1.41.1`,  from 1.42.0 rust [dropped 32-bit apple target support](https://blog.rust-lang.org/2020/01/03/reducing-support-for-32-bit-apple-targets.html))
 - `cargo` (tested on `cargo 1.41.0`)
 - `cocoapods` (`$ sudo gem install cocoapods`)
 - `android_ndk` (tested on `r19`)
