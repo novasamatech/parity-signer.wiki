@@ -62,6 +62,7 @@ const identities = [
         name: 'funding account2',
         createdAt: 1571068850409,
         updatedAt: 1571078850509,
+        networkPathId: 'westend' //override the network
       },
       '1': {
         name: 'ethereum frontier account',
