@@ -37,7 +37,7 @@ This should open a menu on the device. In that menu go to `Dev Settings` > `Debu
 7. `yarn run android`
 
 #### tests fail or timeout unexpectedly
-- erase simulator data
-- `yarn clean && yarn`
-- `yarn start --reset-cache`
-- build & run as above
+1. erase simulator data
+2. `yarn clean && yarn`
+3. `yarn start --reset-cache`
+4. build & run as above
