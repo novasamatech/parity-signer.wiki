@@ -15,10 +15,10 @@ This should open a menu on the device. In that menu go to `Dev Settings` > `Debu
 ### Upgrading NDK from `r13b` to `r19`
 
 1. [Download NDK `r19`](https://developer.android.com/ndk/downloads/), unpack it in a convenient location.
-1. Update your `NDK_HOME` env variable to the absolute path of the NDK directory.
-1. Edit `./android/local.properties` so that `ndk.dir` points to the absolute path to the NDK directory.
-1. Remove old NDK build with `rm -rf ./NDK`.
-1. Build the new NDK with `./create-ndk-standalone.sh`.
+2. Update your `NDK_HOME` env variable to the absolute path of the NDK directory.
+3. Edit `./android/local.properties` so that `ndk.dir` points to the absolute path to the NDK directory.
+4. Remove old NDK build with `rm -rf ./NDK`.
+5. Build the new NDK with `./create-ndk-standalone.sh`.
 
 ### Cannot run after upgrade to latest codebase
 
@@ -35,3 +35,9 @@ This should open a menu on the device. In that menu go to `Dev Settings` > `Debu
 #### build on Android
 6. clean build with `cd android && ./gradlew clean && cd ..`
 7. `yarn run android`
+
+#### tests fail or timeout unexpectedly
+- erase simulator data
+- `yarn clean && yarn`
+- `yarn start --reset-cache`
+- build & run as above
