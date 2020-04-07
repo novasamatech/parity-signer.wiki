@@ -41,3 +41,10 @@ This should open a menu on the device. In that menu go to `Dev Settings` > `Debu
 2. `yarn clean && yarn`
 3. `yarn start --reset-cache`
 4. build & run as above
+
+### Can't build the rust part or start `./setup_mac.sh`
+If shell has this error:
+```shelll
+error: component 'rust-std' for target 'armv7-apple-ios' is unavailable for download for channel stable
+```
+Please switch rustup toolchains to version `1.41.1` with `rustup default 1.41.1` since from 1.42.0 rust [dropped 32-bit apple target support](https://blog.rust-lang.org/2020/01/03/reducing-support-for-32-bit-apple-targets.html)), the latest version for building ios target is 1.41.1.
