@@ -36,8 +36,8 @@ This should open a menu on the device. In that menu go to `Dev Settings` > `Debu
 6. clean build with `cd android && ./gradlew clean && cd ..`
 7. `yarn run android`
 
-#### tests fail or timeout unexpectedly
-1. erase simulator data
+### E2E Tests fail or timeout unexpectedly
+1. erase simulator data on iOS Simulator with `Device` -> `Erase all content and settings`
 2. `yarn clean && yarn`
 3. `yarn start --reset-cache`
 4. build & run as above
