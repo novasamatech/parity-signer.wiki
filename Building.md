@@ -18,6 +18,10 @@
 
 ### Setup
 
+First generate a keystore file for Android developing:
+
+`cd ./android/app && keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000`
+
 - macOS
 
     ```
