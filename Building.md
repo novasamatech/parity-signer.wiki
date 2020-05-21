@@ -1,7 +1,7 @@
 
 ### Requirements
 
-TODO REVIEW THIS NOTE: {
+TODO REVIEW THIS NOTE (as I can't do PR on this due to https://github.com/paritytech/parity-signer/issues/621 ): {
 
 - `rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android`
 
