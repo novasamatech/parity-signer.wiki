@@ -1,6 +1,12 @@
 
 ### Requirements
 
+TODO REVIEW THIS NOTE: {
+
+- `rustup target add aarch64-linux-android armv7-linux-androideabi i686-linux-android`
+
+}
+
 - `node.js` ( `>=10`)
 - `yarn` (tested on `1.6.0`)
 - `rustup` (tested on `rustup 1.21.0`)
