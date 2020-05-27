@@ -1,5 +1,3 @@
-# QA Checking List for Parity Signer
-
 ## Identity Manipulation
 
 * Identity could be generated with 12 words recovery phrase
