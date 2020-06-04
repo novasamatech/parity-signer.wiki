@@ -25,7 +25,7 @@ TODO REVIEW THIS NOTE (as I can't do PR on this due to [#621](https://github.com
 ### Setup
 
     ```
-    ./setup_linux.sh
+    ./scripts/init.sh
 
     echo "ndk.dir=$NDK_HOME" > android/local.properties
     echo "sdk.dir=$ANDROID_HOME" >> android/local.properties
