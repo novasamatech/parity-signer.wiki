@@ -16,3 +16,9 @@ In this page we will list the steps to publish the app on iOS App Store / Androi
 2. In the following menu, click `Validate App`.
 3. Click 'Distribute App' for uploading to Test Flight.
 4. Then it should be seen on Test Flight on [Apple Connect](https://appstoreconnect.apple.com/), after it is approved, it could be used with the internal test team.
+
+## Generate Android Unsigned APK
+
+1. `yarn install` to install all the related dependencies.
+2. `yarn build-rust:android` to build the Rust part for android.
+3. `cd android && ./gradlew assemblyRelease` for generating unsigned apk.
