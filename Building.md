@@ -23,13 +23,11 @@ TODO REVIEW THIS NOTE (as I can't do PR on this due to [#621](https://github.com
 \* It's recommended to install **Android Studio** and use that to install the necessary build tools and SDKs for the Android version you want to test on. It's also the best way to test in the emulator. 
 
 ### Setup
-
-    ```
+    
     ./scripts/init.sh
 
     echo "ndk.dir=$NDK_HOME" > android/local.properties
     echo "sdk.dir=$ANDROID_HOME" >> android/local.properties
-    ```
 
 ### Run 
 
