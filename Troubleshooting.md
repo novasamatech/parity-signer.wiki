@@ -1,4 +1,4 @@
-### "No dimension set for key window" on Android < 5.0
+## "No dimension set for key window" on Android < 5.0
 
 This error should be accompanied with `error: closed` in terminal when deploying the debug version of the signer on a device that runs Android older than 5.0. It happens because the Android API does not support the reverse proxy that would allow the phone to communicate with the debug server on your computer.
 
@@ -12,15 +12,18 @@ adb shell input keyevent 82
 
 This should open a menu on the device. In that menu go to `Dev Settings` > `Debug server host & port for device`, and enter your local IP address with port 8081 (eg. `192.168.1.42:8081`). Restart the app, the error should disappear.
 
-### Upgrading NDK from `r13b` to `r19`
+## Can't build the rust part or start `./scripts/init.sh`
+If shell has this error:
+```shelll
+error: component 'rust-std' for target 'armv7-apple-ios' is unavailable for download for channel stable
+```
+Please switch rustup toolchains to version `1.41.1` with `rustup default 1.41.1` since from 1.42.0 rust [dropped 32-bit apple target support](https://blog.rust-lang.org/2020/01/03/reducing-support-for-32-bit-apple-targets.html)), the latest version for building ios target is 1.41.1.
 
-1. [Download NDK `r19`](https://developer.android.com/ndk/downloads/), unpack it in a convenient location.
-2. Update your `NDK_HOME` env variable to the absolute path of the NDK directory.
-3. Edit `./android/local.properties` so that `ndk.dir` points to the absolute path to the NDK directory.
-4. Remove old NDK build with `rm -rf ./NDK`.
-5. Build the new NDK with `./create-ndk-standalone.sh`.
+## Can't find NDK with `yarn android`
 
-### Cannot run after upgrade to latest codebase
+From [4.3.1](https://github.com/paritytech/parity-signer/commit/ea5786c85661d9b176795b9386af640b3e73aff3) we use the latest prebuild NDK for building rust part library for android, so that need to build the standalone ndk manually. If you have build or develop Signer before 4.3.1, please download the latest NDK [here](https://developer.android.com/ndk/downloads) and point the `NKD_HOME` environment variable to it.
+
+## Cannot run after upgrade to latest codebase
 
 1. `yarn clean`
 2. `yarn install`
@@ -36,15 +39,8 @@ This should open a menu on the device. In that menu go to `Dev Settings` > `Debu
 6. clean build with `cd android && ./gradlew clean && cd ..`
 7. `yarn run android`
 
-### E2E Tests fail or timeout unexpectedly
+## E2E Tests fail or timeout unexpectedly
 1. erase simulator data on iOS Simulator with `Device` -> `Erase all content and settings`
 2. `yarn clean && yarn`
 3. `yarn start --reset-cache`
 4. build & run as above
-
-### Can't build the rust part or start `./setup_mac.sh`
-If shell has this error:
-```shelll
-error: component 'rust-std' for target 'armv7-apple-ios' is unavailable for download for channel stable
-```
-Please switch rustup toolchains to version `1.41.1` with `rustup default 1.41.1` since from 1.42.0 rust [dropped 32-bit apple target support](https://blog.rust-lang.org/2020/01/03/reducing-support-for-32-bit-apple-targets.html)), the latest version for building ios target is 1.41.1.
