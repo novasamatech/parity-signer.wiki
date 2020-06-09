@@ -21,7 +21,9 @@ Please switch rustup toolchains to version `1.41.1` with `rustup default 1.41.1`
 
 ## Can't find NDK with `yarn android`
 
-From [4.3.1](https://github.com/paritytech/parity-signer/commit/ea5786c85661d9b176795b9386af640b3e73aff3) we use the latest prebuild NDK for building rust part library for android, so that need to build the standalone ndk manually. If you have build or develop Signer before 4.3.1, please download the latest NDK [here](https://developer.android.com/ndk/downloads) and point the `NKD_HOME` environment variable to it.
+## Changes from 4.3.1
+
+From [4.3.1](https://github.com/paritytech/parity-signer/commit/ea5786c85661d9b176795b9386af640b3e73aff3) we use the latest prebuild NDK (r21) toolchains for building rust libraries for android, so that we do not need to build the standalone NDK toolchains manually. If you have built or develop Parity Signer before 4.3.1, please download the NDK r19 or newer[here](https://developer.android.com/ndk/downloads) and point the `NKD_HOME` environment variable to it with e.g. `export NDK_HOME=/path/to/latest/ndk`
 
 ## Cannot run after upgrade to latest codebase
 
