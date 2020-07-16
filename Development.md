@@ -24,7 +24,7 @@
     cd ios && pod install && cd ..
     ```   
 
-### Run 
+### Develop 
 
 - Start React Native server
 
@@ -45,9 +45,3 @@ Then:
     ```
     yarn android
     ```
-
-
-### Generate Android Unsigned APK
-
-1. `yarn install` to install all the related dependencies.
-2. `cd android && ./gradlew assemblyRelease` for generating unsigned apk.
