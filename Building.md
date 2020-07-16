@@ -50,5 +50,4 @@ Then:
 ### Generate Android Unsigned APK
 
 1. `yarn install` to install all the related dependencies.
-2. `yarn build-rust:android` to build the Rust part for android.
-3. `cd android && ./gradlew assemblyRelease` for generating unsigned apk.
+2. `cd android && ./gradlew assemblyRelease` for generating unsigned apk.
