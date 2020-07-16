@@ -20,7 +20,6 @@
 - Install Dependencies
 
     ```
-    yarn
     yarn build
     ```   
 
