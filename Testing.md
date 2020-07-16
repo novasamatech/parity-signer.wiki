@@ -25,6 +25,8 @@ Corresponding data:
 
 ### Unit Test
 
+If dependencies are not installed please first run yarn build.
+
 Run `yarn unit` for all the units test.
 
 If debugging is needed:
