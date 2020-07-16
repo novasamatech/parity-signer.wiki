@@ -21,7 +21,7 @@
 
     ```
     yarn
-    cd ios && pod install && cd ..
+    yarn build
     ```   
 
 ### Develop 
