@@ -23,6 +23,12 @@
     yarn build
     ```   
 
+- Generate an Android Debug Key if it is first time.
+
+    ```
+    ./scripts/gen_key.sh
+    ```
+
 ### Develop 
 
 - Start React Native server
