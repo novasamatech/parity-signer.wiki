@@ -1,6 +1,6 @@
 Welcome to the Parity Signer wiki!
 
-- [Building](https://github.com/paritytech/parity-signer/wiki/Building)
+- [Building and Publishing](https://github.com/paritytech/parity-signer/wiki/Building-and-Publishing)
 - [Testing](https://github.com/paritytech/parity-signer/wiki/Testing)
 - [Troubleshooting](https://github.com/paritytech/parity-signer/wiki/Troubleshooting)
 - [Publishing](https://github.com/paritytech/parity-signer/wiki/Publishing)
