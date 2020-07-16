@@ -47,6 +47,8 @@ yarn global add detox-cli
 
 #### Complete Test
 
+If dependencies are not installed please first run `yarn build`.
+
 1. run react native server with `yarn start`
 
 2. run `yarn e2e:ios` or `yarn e2e:android`.
