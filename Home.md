@@ -7,4 +7,3 @@ Welcome to the Parity Signer wiki!
 - [HDKD Feature](https://github.com/paritytech/parity-signer/wiki/HDKD-on-Parity-Signer)
 - [QA Checking List](https://github.com/paritytech/parity-signer/wiki/QA-Checking-List)
 
-More usage instructions could be find on [Parity Wiki](https://wiki.parity.io/Parity-Signer-Mobile-App).
