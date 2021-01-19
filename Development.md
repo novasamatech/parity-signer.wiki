@@ -9,9 +9,16 @@
 - `Xcode` (only for iOS, tested on `Version 11.3.1 (9F2000)`)
 
 #### Android
-- `Android Studio` (only for Android, tested on `Version 3.3`)
+- `Android Studio` (only for Android, tested on `Version 4.2`)
 - `$JAVA_HOME` envarionment variable set to java home directory (eg. `/Library/Java/JavaVirtualMachines/jdk1.8.0_60.jdk/Contents/Home`)
 - `$ANDROID_HOME` environment variable set to Android SDK directory (eg. `/home/your_username/Android/Sdk`)*.
+- Export variables should look like this in `~/.bashrc` or equivalent (e.g `~/.zshrc`)
+```
+# React native Android development
+ export ANDROID_HOME=$HOME/Android/Sdk
+ export JAVA_HOME=$(readlink -f /usr/bin/javac | sed "s:/bin/javac::")
+ export NDK_HOME=$ANDROID_HOME/ndk-bundle
+```
 
 \* It's recommended to install **Android Studio** and use that to install the necessary build tools and SDKs for the Android version you want to test on. It's also the best way to test in the emulator. 
 
