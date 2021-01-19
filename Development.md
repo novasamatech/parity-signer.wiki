@@ -19,8 +19,13 @@
 
 - Install Dependencies
 
+- iOS
     ```
-    yarn build
+    yarn install:ios
+    ```   
+- Android
+    ```
+    yarn install
     ```   
 
 - Generate an Android Debug Key if it is first time.
