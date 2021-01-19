@@ -17,7 +17,7 @@
 
 ### Setup
 
-- Install Dependencies
+Install Dependencies
 
 - iOS
     ```
